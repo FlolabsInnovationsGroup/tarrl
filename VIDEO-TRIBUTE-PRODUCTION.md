@@ -24,3 +24,17 @@ Script and EDL are also provided in the ChatGPT edit package `TARRL_Admiral_Inma
 Critical source excerpts at 00:44:14, 00:50:29, 00:52:04, 00:57:23, 00:59:02, 01:00:49, 01:02:26, and 01:05:24. **Zoom diarization misattributes some of Admiral Inman's statements to Dean Ma; check original video/audio before quoting or adding captions.**
 
 Do not use a third-party Ford video clip (source 22:40–23:52), private family references, or camera troubleshooting. Preserve full speaker context, secure relevant recording permissions, and double-check audio transitions, visibility of Inman, and color/audio consistency before release. Target deliverable: 1280×720 H.264/AAC 45-minute edit plus a 5–8-minute webpage highlight later.
+## Additional Inman-focused edit — 7 minutes 20 seconds
+
+A second cut prioritizes Admiral Inman's voice and is preferable as the featured memorial video on the TARRL Team page. The source file is the same July 10, 2025 original. Program includes 12 seconds of opening title, 417 seconds of original footage, and 11 seconds of closing slate.
+
+| Original recording in → out | Duration | Subject |
+|---|---:|---|
+| 00:33:53–00:35:25 | 1:32 | Start small; demonstrate industry-ready outcomes |
+| 00:44:14–00:45:37 | 1:23 | From classroom to laboratory |
+| 00:50:29–00:52:21 | 1:52 | JPL/NASA and the value of experiments |
+| 00:59:02–00:59:58 | 0:56 | Laboratory engagement before expansion |
+| 01:02:26–01:03:14 | 0:48 | Focused campus proof-of-concept |
+| 01:05:11–01:05:37 | 0:26 | Preserving the initiative beyond its original champions |
+
+**Status as of December 5, 2026:** Two source-based edit decision lists, a local FFmpeg renderer for both versions, and a private in-browser virtual edit preview are packaged in `TARRL_Admiral_Inman_Tribute_Updated_Edit_Package.zip` in the ChatGPT conversation. They are **not completed MP4 renders**. The private archive streaming URL must not be added to public source control or embedded on TARRL.org, since it exposes the entire unedited original recording. Publish only a reviewed, newly rendered MP4. The preview can seek through the original 803 MB recording from the archive or a local copy but has not been validated against the streaming server from this environment.
